@@ -1,0 +1,10 @@
+[Unit]
+Description=Microcelula cerebrozinho
+After=network.target
+[Service]
+ExecStart=/usr/bin/node /opt/microcelula/oracle/server.js
+Restart=always
+User=microcelula
+Environment=PORT=8787
+[Install]
+WantedBy=multi-user.target

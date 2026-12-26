@@ -1,1 +1,65 @@
-# microcelula-nuvens
+# Microcélula / cérebrozinho multi-nuvem
+
+A placa de silício virtual do Alesson, rodando em todas as nuvens: um núcleo
+único pequeno que sente, decide e cala — sem depender de fibra de ninguém.
+Cada nuvem é só uma tomada onde a mesma célula pluga.
+
+**Nada foi cadastrado, publicado ou gasto.** Pacote local, prova local.
+Publicar em qualquer nuvem só com sim explícito do Alesson, uma de cada vez.
+
+## O núcleo (`nucleo.js`, 2.306 bytes, zero dependência)
+
+Porta JS da prova `zbit-aia-supreme` (2026-12-24) + selos do cérebrozinho
+da Nossa Nuvem. Sente um canal por leitura, com selo de quem mediu:
+
+- Canais: `rio_cm_dia` (ANA), `pm25` (PurpleAir/Fiocruz), `fogo_km` (INPE)
+- Selos: INPE/ANA/Fiocruz = oficial; PurpleAir/guardião = comunidade
+- Decide: **CALADO / OBSERVA / AVISA / QUARENTENA**
+  - sem selo ou valor inválido → QUARENTENA (não aprende, não vira fato)
+  - sensor travado (8 leituras iguais) → QUARENTENA
+  - mediana de 5 mata spike isolado; CUSUM pega deriva sustentada
+  - histerese: AVISA não pisca
+- **Estado serializado ≤ 242 bytes** (medido: máx. 102 bytes na prova)
+- Quem mediu vai na resposta (`quem_mediu` + `selo`), nunca misturado
+
+## Adaptadores (mesmo núcleo, só a tomada muda)
+
+| Nuvem | Arquivo | Estado mora onde | Observação honesta |
+|---|---|---|---|
+| Cloudflare Worker | `cloudflare/worker.js` + `wrangler.toml` | KV (binding) ou memória do isolate | borda, latência menor; conta nova só com sim |
+| Render | `render/server.js` + `render.yaml` | memória do processo | grátis dorme 15 min: aviso urgente não mora só aqui |
+| Vercel | `vercel/api/microcelula.js` | memória da instância (efêmero) | Hobby é não comercial; persistência = Neon |
+| Oracle VM | `oracle/server.js` + `microcelula.service` | arquivo local ≤242 B | Always Free, sempre ligada; cartão só identidade |
+| GitHub Codespaces/Actions | `github/cli.js` + workflow + devcontainer | arquivo no repo/workspace | bancada e tarefa temporária, não vigia 24h |
+| Neon | `neon/estado.js` + `schema.sql` | Postgres, `check octet_length <= 242` | guarda estado; quem decide é o núcleo |
+
+## Prova (local, 2026-12-26)
+
+`node prova/prova.mjs` — mesmos 7 vetores (`vetores.json`) em todos os
+6 adaptadores: normal CALADO, PM alto AVISA, fogo perto AVISA, sem selo
+QUARENTENA, valor inválido QUARENTENA, travado QUARENTENA, subida
+sustentada OBSERVA/AVISA.
+
+Resultado em `prova/resultado.json`: **VERDE nos 6**, estado máx. 102/242
+bytes, latência local 9–71 µs/decisão (1.000 decisões/adaptador; Oracle e
+GitHub incluem escrita do arquivo de estado, Cloudflare inclui Request/JSON).
+
+Limites declarados da prova: adaptadores simulados localmente (KV falso,
+store Neon em memória, sem rede); latência é desta máquina, não da nuvem;
+vetores sintéticos, não campo. Prova viva = publicar 1 nuvem com sim e
+medir de verdade, depois replicar.
+
+## Processo
+
+1. Lido o estado anterior: `zbit-aia-supreme/prova_supreme.py` (EWMA+CUSUM+
+   mediana+histerese+travado) e `nossa-nuvem/cerebrozinho/prova.py` (selos).
+2. Núcleo portado para JS sem dependência — a língua que todas as nuvens
+   falam (Worker, Vercel, Render, Oracle, Actions) sem tradutor.
+3. Falha achada e corrigida na prova: fogo a 2 km dava CALADO (escala
+   fraca) e Worker com KV herdava estado da memória. Causa registrada,
+   correção no núcleo/adaptador, prova refeita verde.
+4. Nenhuma conta criada, nada publicado, nenhum gasto, nenhum segredo.
+
+## Prova viva Cloudflare 2026-12-26
+Worker microcelula free sem cartão: https://microcelula.abreu-tech-contabilidade.workers.dev/
+GET 200; Fiocruz pm25 80 AVISA selo oficial estado 83 bytes; sem selo QUARENTENA; Fiocruz pm25 10 CALADO 82 bytes. GET latência desta máquina 0,27–0,83s (5x); POST frio 4,58s. Sem KV: estado memória isolate pode zerar. cf-ray Fortaleza.

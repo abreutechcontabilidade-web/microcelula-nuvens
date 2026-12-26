@@ -1,0 +1,431 @@
+{
+ "data": "2026-12-26",
+ "local": true,
+ "rede": false,
+ "adaptadores": {
+  "cloudflare": {
+   "casos": [
+    {
+     "vetor": "normal_calado",
+     "decisoes": [
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "pm_alto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_perto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "sem_selo_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "valor_invalido_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "travado_quarentena",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "subida_sustentada",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "OBSERVA",
+      "AVISA",
+      "AVISA",
+      "AVISA",
+      "AVISA"
+     ],
+     "ok": true
+    }
+   ],
+   "max_bytes_estado": 102,
+   "latencia_us_media": 71.1,
+   "ok": true
+  },
+  "render": {
+   "casos": [
+    {
+     "vetor": "normal_calado",
+     "decisoes": [
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "pm_alto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_perto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "sem_selo_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "valor_invalido_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "travado_quarentena",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "subida_sustentada",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "OBSERVA",
+      "AVISA",
+      "AVISA",
+      "AVISA",
+      "AVISA"
+     ],
+     "ok": true
+    }
+   ],
+   "max_bytes_estado": 102,
+   "latencia_us_media": 9.9,
+   "ok": true
+  },
+  "vercel": {
+   "casos": [
+    {
+     "vetor": "normal_calado",
+     "decisoes": [
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "pm_alto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_perto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "sem_selo_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "valor_invalido_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "travado_quarentena",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "subida_sustentada",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "OBSERVA",
+      "AVISA",
+      "AVISA",
+      "AVISA",
+      "AVISA"
+     ],
+     "ok": true
+    }
+   ],
+   "max_bytes_estado": 102,
+   "latencia_us_media": 9.3,
+   "ok": true
+  },
+  "oracle": {
+   "casos": [
+    {
+     "vetor": "normal_calado",
+     "decisoes": [
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "pm_alto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_perto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "sem_selo_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "valor_invalido_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "travado_quarentena",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "subida_sustentada",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "OBSERVA",
+      "AVISA",
+      "AVISA",
+      "AVISA",
+      "AVISA"
+     ],
+     "ok": true
+    }
+   ],
+   "max_bytes_estado": 102,
+   "latencia_us_media": 45.4,
+   "ok": true
+  },
+  "github": {
+   "casos": [
+    {
+     "vetor": "normal_calado",
+     "decisoes": [
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "pm_alto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_perto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "sem_selo_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "valor_invalido_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "travado_quarentena",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "subida_sustentada",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "OBSERVA",
+      "AVISA",
+      "AVISA",
+      "AVISA",
+      "AVISA"
+     ],
+     "ok": true
+    }
+   ],
+   "max_bytes_estado": 102,
+   "latencia_us_media": 43,
+   "ok": true
+  },
+  "neon": {
+   "casos": [
+    {
+     "vetor": "normal_calado",
+     "decisoes": [
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "pm_alto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_perto_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "sem_selo_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "valor_invalido_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "travado_quarentena",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "CALADO",
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "subida_sustentada",
+     "decisoes": [
+      "CALADO",
+      "CALADO",
+      "OBSERVA",
+      "AVISA",
+      "AVISA",
+      "AVISA",
+      "AVISA"
+     ],
+     "ok": true
+    }
+   ],
+   "max_bytes_estado": 102,
+   "latencia_us_media": 13,
+   "ok": true
+  }
+ },
+ "nucleo_bytes": 2306,
+ "teto_estado_bytes": 242,
+ "estado_dentro_do_teto": true,
+ "ok": true
+}

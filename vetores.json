@@ -1,0 +1,133 @@
+{
+ "vetores": [
+  {
+   "nome": "normal_calado",
+   "passos": [
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": 12
+    }
+   ],
+   "espera": [
+    "CALADO"
+   ]
+  },
+  {
+   "nome": "pm_alto_avisa",
+   "passos": [
+    {
+     "fonte": "PurpleAir",
+     "tipo": "pm25",
+     "valor": 82
+    }
+   ],
+   "espera": [
+    "AVISA"
+   ]
+  },
+  {
+   "nome": "fogo_perto_avisa",
+   "passos": [
+    {
+     "fonte": "INPE",
+     "tipo": "fogo_km",
+     "valor": 2
+    }
+   ],
+   "espera": [
+    "AVISA"
+   ]
+  },
+  {
+   "nome": "sem_selo_quarentena",
+   "passos": [
+    {
+     "fonte": "desconhecida",
+     "tipo": "pm25",
+     "valor": 99
+    }
+   ],
+   "espera": [
+    "QUARENTENA"
+   ]
+  },
+  {
+   "nome": "valor_invalido_quarentena",
+   "passos": [
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": null
+    }
+   ],
+   "espera": [
+    "QUARENTENA"
+   ]
+  },
+  {
+   "nome": "travado_quarentena",
+   "passos": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "preenche": {
+    "fonte": "Fiocruz",
+    "tipo": "pm25",
+    "valor": 20
+   },
+   "espera_ultimo": "QUARENTENA"
+  },
+  {
+   "nome": "subida_sustentada",
+   "passos": [
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": 10
+    },
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": 14
+    },
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": 18
+    },
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": 22
+    },
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": 26
+    },
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": 30
+    },
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": 34
+    }
+   ],
+   "espera_ultimo_em": [
+    "OBSERVA",
+    "AVISA"
+   ]
+  }
+ ]
+}

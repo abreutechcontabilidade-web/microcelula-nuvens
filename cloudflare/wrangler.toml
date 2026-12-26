@@ -1,0 +1,6 @@
+name="microcelula"
+main="worker.js"
+compatibility_date="2026-12-01"
+# [[kv_namespaces]]  # descomentar apos criar KV (so com sim do dono)
+# binding="MICROCELULA"
+# id="PREENCHER"

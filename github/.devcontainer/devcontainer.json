@@ -1,0 +1,1 @@
+{"name":"microcelula","image":"mcr.microsoft.com/devcontainers/javascript-node:22","postCreateCommand":"node prova/prova.mjs"}

@@ -4,7 +4,7 @@ import{estadoInicial,responder}from"../nucleo.js";
 export function criarAdaptador(store){
   return{async tratar(entrada){
     const raw=await store.get("estado");
-    const st=raw?JSON.parse(raw):estadoInicial();
+    let st=estadoInicial();try{if(raw)st=JSON.parse(raw)}catch{st=estadoInicial()}
     const r=responder(st,entrada);
     await store.set("estado",JSON.stringify(r.estado));
     return{...r,nuvem:"neon"};

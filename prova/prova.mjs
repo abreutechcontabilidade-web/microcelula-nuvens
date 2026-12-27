@@ -14,7 +14,8 @@ const vetores = JSON.parse(readFileSync(new URL("../vetores.json", import.meta.u
 function passosDe(v) {
   return v.passos.map(p => ({ ...(v.preenche || {}), ...p }));
 }
-function conferir(v, decisoes) {
+function conferir(v, decisoes, respostas=[]) {
+  if (v.espera_campos && !Object.entries(v.espera_campos).every(([k,val])=>respostas.at(-1)?.[k]===val)) return false;
   if (v.espera) return JSON.stringify(decisoes) === JSON.stringify(v.espera);
   if (v.espera_ultimo) return decisoes.at(-1) === v.espera_ultimo;
   if (v.espera_ultimo_em) return v.espera_ultimo_em.includes(decisoes.at(-1));
@@ -53,13 +54,13 @@ for (const [nome, ad] of Object.entries(adaptadores)) {
   let maxBytes = 0;
   for (const v of vetores) {
     await ad.reiniciar();
-    const decisoes = [];
+    const decisoes = []; const respostas=[];
     for (const p of passosDe(v)) {
       const r = await ad.tratar(p);
-      decisoes.push(r.decisao);
+      respostas.push(r); decisoes.push(r.decisao);
       maxBytes = Math.max(maxBytes, r.bytes_estado);
     }
-    const ok = conferir(v, decisoes);
+    const ok = conferir(v, decisoes, respostas);
     tudoOk &&= ok;
     casos.push({ vetor: v.nome, decisoes, ok });
   }

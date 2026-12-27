@@ -67,10 +67,75 @@
       "AVISA"
      ],
      "ok": true
+    },
+    {
+     "vetor": "mistura_fontes_nao_contamina",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "estacoes_separadas",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "vazante_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fonte_constructor_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "tipo_toString_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_4km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_limiar_10km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "selo_corpo_nao_autenticado",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "json_ruim_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
     }
    ],
-   "max_bytes_estado": 102,
-   "latencia_us_media": 71.1,
+   "max_bytes_estado": 58,
+   "latencia_us_media": 79.8,
    "ok": true
   },
   "render": {
@@ -137,10 +202,75 @@
       "AVISA"
      ],
      "ok": true
+    },
+    {
+     "vetor": "mistura_fontes_nao_contamina",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "estacoes_separadas",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "vazante_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fonte_constructor_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "tipo_toString_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_4km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_limiar_10km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "selo_corpo_nao_autenticado",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "json_ruim_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
     }
    ],
-   "max_bytes_estado": 102,
-   "latencia_us_media": 9.9,
+   "max_bytes_estado": 58,
+   "latencia_us_media": 18.6,
    "ok": true
   },
   "vercel": {
@@ -207,10 +337,75 @@
       "AVISA"
      ],
      "ok": true
+    },
+    {
+     "vetor": "mistura_fontes_nao_contamina",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "estacoes_separadas",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "vazante_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fonte_constructor_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "tipo_toString_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_4km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_limiar_10km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "selo_corpo_nao_autenticado",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "json_ruim_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
     }
    ],
-   "max_bytes_estado": 102,
-   "latencia_us_media": 9.3,
+   "max_bytes_estado": 58,
+   "latencia_us_media": 17,
    "ok": true
   },
   "oracle": {
@@ -277,10 +472,75 @@
       "AVISA"
      ],
      "ok": true
+    },
+    {
+     "vetor": "mistura_fontes_nao_contamina",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "estacoes_separadas",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "vazante_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fonte_constructor_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "tipo_toString_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_4km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_limiar_10km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "selo_corpo_nao_autenticado",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "json_ruim_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
     }
    ],
-   "max_bytes_estado": 102,
-   "latencia_us_media": 45.4,
+   "max_bytes_estado": 58,
+   "latencia_us_media": 43.6,
    "ok": true
   },
   "github": {
@@ -347,10 +607,75 @@
       "AVISA"
      ],
      "ok": true
+    },
+    {
+     "vetor": "mistura_fontes_nao_contamina",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "estacoes_separadas",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "vazante_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fonte_constructor_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "tipo_toString_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_4km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_limiar_10km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "selo_corpo_nao_autenticado",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "json_ruim_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
     }
    ],
-   "max_bytes_estado": 102,
-   "latencia_us_media": 43,
+   "max_bytes_estado": 58,
+   "latencia_us_media": 37.4,
    "ok": true
   },
   "neon": {
@@ -417,14 +742,79 @@
       "AVISA"
      ],
      "ok": true
+    },
+    {
+     "vetor": "mistura_fontes_nao_contamina",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "estacoes_separadas",
+     "decisoes": [
+      "AVISA",
+      "CALADO"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "vazante_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fonte_constructor_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "tipo_toString_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_4km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "fogo_limiar_10km_avisa",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "selo_corpo_nao_autenticado",
+     "decisoes": [
+      "AVISA"
+     ],
+     "ok": true
+    },
+    {
+     "vetor": "json_ruim_quarentena",
+     "decisoes": [
+      "QUARENTENA"
+     ],
+     "ok": true
     }
    ],
-   "max_bytes_estado": 102,
-   "latencia_us_media": 13,
+   "max_bytes_estado": 58,
+   "latencia_us_media": 20.4,
    "ok": true
   }
  },
- "nucleo_bytes": 2306,
+ "nucleo_bytes": 5030,
  "teto_estado_bytes": 242,
  "estado_dentro_do_teto": true,
  "ok": true

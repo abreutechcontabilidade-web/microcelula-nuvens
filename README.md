@@ -63,3 +63,20 @@ medir de verdade, depois replicar.
 ## Prova viva Cloudflare 2026-12-26
 Worker microcelula free sem cartão: https://microcelula.abreu-tech-contabilidade.workers.dev/
 GET 200; Fiocruz pm25 80 AVISA selo oficial estado 83 bytes; sem selo QUARENTENA; Fiocruz pm25 10 CALADO 82 bytes. GET latência desta máquina 0,27–0,83s (5x); POST frio 4,58s. Sem KV: estado memória isolate pode zerar. cf-ray Fortaleza.
+
+## Correções Claude 2026-12-26 (local, NÃO publicado/deployado)
+Vetores falhos primeiro (prova VERMELHA nos 6), depois correção, prova VERDE
+16 vetores x 6 adaptadores, estado máx. 58B/canal:
+1. Estado separado por fonte+tipo+estação (máx. 16 canais): PM2,5 alto da
+   Fiocruz não contamina rio da ANA nem outra estação.
+2. Fonte/tipo em lista fechada (Map): "constructor"/"toString" = QUARENTENA.
+3. Selo do corpo é só declarado: resposta traz `selo_declarado`,
+   `quem_mediu_declarado`, `autenticado:false`. Autenticação real = chave
+   fora do corpo, pendente (autoridade/Durable Object, sim do Alesson).
+4. Vazante detectada: rio usa módulo, -30 cm/dia já AVISA.
+5. Fogo limiar duro: 10 km AVISA, 4 km AVISA (antes 4 km CALADO).
+6. JSON ruim = QUARENTENA em todos adaptadores (texto bruto ao núcleo),
+   provado HTTP real no Render: ruim responde e o próximo bom funciona.
+Limites: teto 242B é por canal; `bytes_total` cresce com canais. Núcleo
+cresceu 2.306 -> 5.030 bytes (honestidade: correção custou tamanho).
+Publicar/deployar só com sim explícito do Alesson.

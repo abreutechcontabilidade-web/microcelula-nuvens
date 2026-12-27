@@ -7,6 +7,6 @@ if(import.meta.url===`file://${process.argv[1]}`){
   createServer(async(req,res)=>{res.setHeader("content-type","application/json");
     if(req.method!=="POST")return res.end(JSON.stringify({ok:true,servico:"microcelula",nuvem:"render"}));
     let corpo="";for await(const c of req)corpo+=c;
-    res.end(JSON.stringify(tratar(JSON.parse(corpo||"{}"))));
+    res.end(JSON.stringify(tratar(corpo))); // bruto: JSON ruim = QUARENTENA
   }).listen(process.env.PORT||10000);
 }

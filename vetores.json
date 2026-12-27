@@ -128,6 +128,139 @@
     "OBSERVA",
     "AVISA"
    ]
+  },
+  {
+   "nome": "mistura_fontes_nao_contamina",
+   "passos": [
+    {
+     "fonte": "Fiocruz",
+     "tipo": "pm25",
+     "valor": 200,
+     "estacao": "Manaus"
+    },
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": 12,
+     "estacao": "Manicore"
+    }
+   ],
+   "espera": [
+    "AVISA",
+    "CALADO"
+   ]
+  },
+  {
+   "nome": "estacoes_separadas",
+   "passos": [
+    {
+     "fonte": "Fiocruz",
+     "tipo": "pm25",
+     "valor": 200,
+     "estacao": "A"
+    },
+    {
+     "fonte": "Fiocruz",
+     "tipo": "pm25",
+     "valor": 10,
+     "estacao": "B"
+    }
+   ],
+   "espera": [
+    "AVISA",
+    "CALADO"
+   ]
+  },
+  {
+   "nome": "vazante_avisa",
+   "passos": [
+    {
+     "fonte": "ANA",
+     "tipo": "rio_cm_dia",
+     "valor": -60
+    }
+   ],
+   "espera": [
+    "AVISA"
+   ]
+  },
+  {
+   "nome": "fonte_constructor_quarentena",
+   "passos": [
+    {
+     "fonte": "constructor",
+     "tipo": "pm25",
+     "valor": 10
+    }
+   ],
+   "espera": [
+    "QUARENTENA"
+   ]
+  },
+  {
+   "nome": "tipo_toString_quarentena",
+   "passos": [
+    {
+     "fonte": "ANA",
+     "tipo": "toString",
+     "valor": 10
+    }
+   ],
+   "espera": [
+    "QUARENTENA"
+   ]
+  },
+  {
+   "nome": "fogo_4km_avisa",
+   "passos": [
+    {
+     "fonte": "INPE",
+     "tipo": "fogo_km",
+     "valor": 4
+    }
+   ],
+   "espera": [
+    "AVISA"
+   ]
+  },
+  {
+   "nome": "fogo_limiar_10km_avisa",
+   "passos": [
+    {
+     "fonte": "INPE",
+     "tipo": "fogo_km",
+     "valor": 10
+    }
+   ],
+   "espera": [
+    "AVISA"
+   ]
+  },
+  {
+   "nome": "selo_corpo_nao_autenticado",
+   "passos": [
+    {
+     "fonte": "Fiocruz",
+     "tipo": "pm25",
+     "valor": 80
+    }
+   ],
+   "espera": [
+    "AVISA"
+   ],
+   "espera_campos": {
+    "autenticado": false,
+    "selo_declarado": "oficial"
+   }
+  },
+  {
+   "nome": "json_ruim_quarentena",
+   "passos": [
+    "{quebrado"
+   ],
+   "espera": [
+    "QUARENTENA"
+   ]
   }
  ]
 }

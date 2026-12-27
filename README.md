@@ -83,3 +83,5 @@ Publicar/deployar só com sim explícito do Alesson.
 
 ## Cabates foto nas nuvens (preparado 2026-12-26, sem deploy)
 `cabates.js` compartilhado: `GET /cabate/:n` busca raw GitHub `prova-rede-foto/nuvem-a|b|c`, decodifica base64, confere SHA-256 do manifesto, serve binário com headers x-sha256/x-nuvem-origem; faltante 404 FALTANTE, selo errado 409 QUARENTENA. `GET /cerebro` estado 50 bytes. Cloudflare worker.js e Render server.js com rotas; Vercel `api/cabate/[n].js` (`/api/cabate/:n`). Prova local `prova/prova-cabates.mjs`: 77/77, 623.645 B idênticos, hash igual, 999 FALTANTE, cérebro 50 B; Render local /cabate/0 8192 B selo ok. worker-unico.js não regenerado (wrangler usa worker.js). Deploy pendente sim Alesson.
+
+Deploy cabates nuvens 2026-12-26.

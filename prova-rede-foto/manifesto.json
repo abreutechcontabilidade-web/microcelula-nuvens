@@ -1,0 +1,546 @@
+{
+  "foto_sha256": "271bc40dd0c3b5f66987f8e7cef45d00fbf7ae777aab56ff360d2edde66543c1",
+  "foto_bytes": 623645,
+  "estado_cerebro_bytes": 50,
+  "cabates": [
+    {
+      "i": 0,
+      "nuvem": "a",
+      "arquivo": "cabate-000-9acd72b42d29.bin",
+      "sha256": "9acd72b42d2967306b752f4d7d1d54eaf7d520f48f69e5e077341e447a5d91f5",
+      "bytes": 8192
+    },
+    {
+      "i": 1,
+      "nuvem": "b",
+      "arquivo": "cabate-001-61380ec1eda1.bin",
+      "sha256": "61380ec1eda10f33ce50e1b1113de84054f4c1a4f436e91a78ed4b84f319e17b",
+      "bytes": 8192
+    },
+    {
+      "i": 2,
+      "nuvem": "c",
+      "arquivo": "cabate-002-e023155f4b3a.bin",
+      "sha256": "e023155f4b3a1d05fb03035bf8dd31382f69200c91105a181002f45c62e81d84",
+      "bytes": 8192
+    },
+    {
+      "i": 3,
+      "nuvem": "a",
+      "arquivo": "cabate-003-8847df99c22d.bin",
+      "sha256": "8847df99c22d594ea26362256e8aec827f4edccca9b2c36e703b84f6b469f2e7",
+      "bytes": 8192
+    },
+    {
+      "i": 4,
+      "nuvem": "b",
+      "arquivo": "cabate-004-190cae7385d9.bin",
+      "sha256": "190cae7385d94c0079032f7c1521a0fe01e536171748b6668fa63e5d31ed06f3",
+      "bytes": 8192
+    },
+    {
+      "i": 5,
+      "nuvem": "c",
+      "arquivo": "cabate-005-5c12ea895a80.bin",
+      "sha256": "5c12ea895a80c0723e6f04004ed00e089389e3f0a3e6529935844f8a463b6989",
+      "bytes": 8192
+    },
+    {
+      "i": 6,
+      "nuvem": "a",
+      "arquivo": "cabate-006-88135c5a6956.bin",
+      "sha256": "88135c5a695699b06fdad49413c18602501a113d0db2eb3ec29343b0d1081b17",
+      "bytes": 8192
+    },
+    {
+      "i": 7,
+      "nuvem": "b",
+      "arquivo": "cabate-007-960cb3d17274.bin",
+      "sha256": "960cb3d17274c26a5c1384050be52ca9e6c9a152bb57874d607db74af01f6154",
+      "bytes": 8192
+    },
+    {
+      "i": 8,
+      "nuvem": "c",
+      "arquivo": "cabate-008-e2e51fc78440.bin",
+      "sha256": "e2e51fc78440c4b3f4a02310294f90901fa47e5fbb6ed453efe6a84c8f43d81d",
+      "bytes": 8192
+    },
+    {
+      "i": 9,
+      "nuvem": "a",
+      "arquivo": "cabate-009-f448afe358a9.bin",
+      "sha256": "f448afe358a995591da868f57e36ba9f1d332a3550acb6a53f0a38ff163c7983",
+      "bytes": 8192
+    },
+    {
+      "i": 10,
+      "nuvem": "b",
+      "arquivo": "cabate-010-7552509970fc.bin",
+      "sha256": "7552509970fc618fcac0789858899a3e229cb72d94a06f838a4b04b4bd1c273b",
+      "bytes": 8192
+    },
+    {
+      "i": 11,
+      "nuvem": "c",
+      "arquivo": "cabate-011-d4dd5db8c793.bin",
+      "sha256": "d4dd5db8c793eb0de8b1d514e647fbc81119fb957844ef5e113140b89be1db85",
+      "bytes": 8192
+    },
+    {
+      "i": 12,
+      "nuvem": "a",
+      "arquivo": "cabate-012-82aafbf1dee8.bin",
+      "sha256": "82aafbf1dee813d27ce1f8e7e7af67f2fcbda5e89fcc39b6c960177e5128e7c2",
+      "bytes": 8192
+    },
+    {
+      "i": 13,
+      "nuvem": "b",
+      "arquivo": "cabate-013-ced46d8f98f9.bin",
+      "sha256": "ced46d8f98f91cbb8626ca1edafdf3f00859f1a2261b5052392bdcd248843cb6",
+      "bytes": 8192
+    },
+    {
+      "i": 14,
+      "nuvem": "c",
+      "arquivo": "cabate-014-d0b92d48a277.bin",
+      "sha256": "d0b92d48a27774415c1e4a333c2e34e93d50305366cfb0287880a9703b843e64",
+      "bytes": 8192
+    },
+    {
+      "i": 15,
+      "nuvem": "a",
+      "arquivo": "cabate-015-2c5b993102ec.bin",
+      "sha256": "2c5b993102ec0835f42a4934ca140481317477ad0e45ae53d21be9f06c767e55",
+      "bytes": 8192
+    },
+    {
+      "i": 16,
+      "nuvem": "b",
+      "arquivo": "cabate-016-54d0605913af.bin",
+      "sha256": "54d0605913af56364b285b18971239d908231fab3be24410ffba01176657ec9e",
+      "bytes": 8192
+    },
+    {
+      "i": 17,
+      "nuvem": "c",
+      "arquivo": "cabate-017-0341ff32fca1.bin",
+      "sha256": "0341ff32fca18489c7986dd71e520e3f1fb87bbbf1b9826373340847aa793cfe",
+      "bytes": 8192
+    },
+    {
+      "i": 18,
+      "nuvem": "a",
+      "arquivo": "cabate-018-855cfee49c75.bin",
+      "sha256": "855cfee49c75447c68bb60d8de2297e56bc2f2fc79487803a93e432fe0728f45",
+      "bytes": 8192
+    },
+    {
+      "i": 19,
+      "nuvem": "b",
+      "arquivo": "cabate-019-042a61de8f9a.bin",
+      "sha256": "042a61de8f9a4a46b69bb8cecd614ea46340e574a89516bdd940e9348486553b",
+      "bytes": 8192
+    },
+    {
+      "i": 20,
+      "nuvem": "c",
+      "arquivo": "cabate-020-a84d0a69097e.bin",
+      "sha256": "a84d0a69097ec1f796f9436e1793a3815193255df84a84ad524238873a68ba7c",
+      "bytes": 8192
+    },
+    {
+      "i": 21,
+      "nuvem": "a",
+      "arquivo": "cabate-021-5fdff003e650.bin",
+      "sha256": "5fdff003e65066e6b5f628db59ad4ea45a83a5593c943850213210a68af28ea6",
+      "bytes": 8192
+    },
+    {
+      "i": 22,
+      "nuvem": "b",
+      "arquivo": "cabate-022-813287782dd2.bin",
+      "sha256": "813287782dd291fb0062bd6ed27782a8cd48dc0f2f7cd01fac06a4d19a267b68",
+      "bytes": 8192
+    },
+    {
+      "i": 23,
+      "nuvem": "c",
+      "arquivo": "cabate-023-1c177bd3977b.bin",
+      "sha256": "1c177bd3977b59112ba6936e1f823d75b96f37afb335d6e419ecc89c73235d3c",
+      "bytes": 8192
+    },
+    {
+      "i": 24,
+      "nuvem": "a",
+      "arquivo": "cabate-024-956c84777102.bin",
+      "sha256": "956c84777102e74a9cd175893dcc3076b65f0bce87d240d70358b6fbb19b8a43",
+      "bytes": 8192
+    },
+    {
+      "i": 25,
+      "nuvem": "b",
+      "arquivo": "cabate-025-40af50de8b36.bin",
+      "sha256": "40af50de8b3640e1b62f628b452b81262f8ae0d53b72aa6c4396c24e4ab8aa0e",
+      "bytes": 8192
+    },
+    {
+      "i": 26,
+      "nuvem": "c",
+      "arquivo": "cabate-026-b92f8ee48601.bin",
+      "sha256": "b92f8ee486010668567b9d4078986cdc6d08467524952bea707a51b8cb149087",
+      "bytes": 8192
+    },
+    {
+      "i": 27,
+      "nuvem": "a",
+      "arquivo": "cabate-027-fbcb07d93946.bin",
+      "sha256": "fbcb07d93946ecc740ff8ba356f53d208293fd9d07a297bc8f60781c2eddf1b0",
+      "bytes": 8192
+    },
+    {
+      "i": 28,
+      "nuvem": "b",
+      "arquivo": "cabate-028-ee3b2f69253b.bin",
+      "sha256": "ee3b2f69253b0ff107550543427c668e7440820e0040ff73c803205763bcc78e",
+      "bytes": 8192
+    },
+    {
+      "i": 29,
+      "nuvem": "c",
+      "arquivo": "cabate-029-d21837ea8721.bin",
+      "sha256": "d21837ea87217909399f96db28edc61bdf9a6463c65700db9c242b02de61f9cf",
+      "bytes": 8192
+    },
+    {
+      "i": 30,
+      "nuvem": "a",
+      "arquivo": "cabate-030-a0f1177923bf.bin",
+      "sha256": "a0f1177923bf21db1851d4ee024daa27e6631b54a3b96e6049f2796360561811",
+      "bytes": 8192
+    },
+    {
+      "i": 31,
+      "nuvem": "b",
+      "arquivo": "cabate-031-645de794d8c8.bin",
+      "sha256": "645de794d8c83aae09eb2746d65a6a2d956797ad6b22995ee0f95228c2dc3623",
+      "bytes": 8192
+    },
+    {
+      "i": 32,
+      "nuvem": "c",
+      "arquivo": "cabate-032-9efdfb3663c5.bin",
+      "sha256": "9efdfb3663c5d8cedbef419fb0dede4b68e3c2461950d49c1c8312207d575444",
+      "bytes": 8192
+    },
+    {
+      "i": 33,
+      "nuvem": "a",
+      "arquivo": "cabate-033-a7dc41cc05d6.bin",
+      "sha256": "a7dc41cc05d6188414761487d3bcdd5d2b6cad41ff9d83106c8fa2c0791203fc",
+      "bytes": 8192
+    },
+    {
+      "i": 34,
+      "nuvem": "b",
+      "arquivo": "cabate-034-0d1b5a13ca43.bin",
+      "sha256": "0d1b5a13ca43a1478ae2afe40f556eb317e57f073d912aef7d9e82eeb6bdaea2",
+      "bytes": 8192
+    },
+    {
+      "i": 35,
+      "nuvem": "c",
+      "arquivo": "cabate-035-9ec0f9298014.bin",
+      "sha256": "9ec0f929801496557fe7765b0b43630d823fd4601ddbed818a9ab007cdffdfc3",
+      "bytes": 8192
+    },
+    {
+      "i": 36,
+      "nuvem": "a",
+      "arquivo": "cabate-036-92e668a671ab.bin",
+      "sha256": "92e668a671ab7d1df42521010a4c8ea2625459b78b4499a243d824af4dc96914",
+      "bytes": 8192
+    },
+    {
+      "i": 37,
+      "nuvem": "b",
+      "arquivo": "cabate-037-90a210645802.bin",
+      "sha256": "90a210645802711b80361a8402c1ef2f3999f5436a63567f0c7262b86a8dfa32",
+      "bytes": 8192
+    },
+    {
+      "i": 38,
+      "nuvem": "c",
+      "arquivo": "cabate-038-bbac434e18fa.bin",
+      "sha256": "bbac434e18fa7006eb06f851cc011d66133f975f692092785d93b5a4b2dda01b",
+      "bytes": 8192
+    },
+    {
+      "i": 39,
+      "nuvem": "a",
+      "arquivo": "cabate-039-b4cf7a5dde85.bin",
+      "sha256": "b4cf7a5dde8526a113cdbb83c16d539681fc49177c3ee7bdb7e05f5a8bd5a55c",
+      "bytes": 8192
+    },
+    {
+      "i": 40,
+      "nuvem": "b",
+      "arquivo": "cabate-040-929cfb501671.bin",
+      "sha256": "929cfb50167123cad222ca6b2d0b13c6cb8b6e41631548d18c865f7f364aac0a",
+      "bytes": 8192
+    },
+    {
+      "i": 41,
+      "nuvem": "c",
+      "arquivo": "cabate-041-f24ca3b779bc.bin",
+      "sha256": "f24ca3b779bc2c54f7a1c53608450e808457554819dec4487ee005a3a2c20327",
+      "bytes": 8192
+    },
+    {
+      "i": 42,
+      "nuvem": "a",
+      "arquivo": "cabate-042-7b767620a233.bin",
+      "sha256": "7b767620a2332a039f1386d8c2f2925740553c7a2f23e8852242f7601958dfc2",
+      "bytes": 8192
+    },
+    {
+      "i": 43,
+      "nuvem": "b",
+      "arquivo": "cabate-043-e2a288142a51.bin",
+      "sha256": "e2a288142a514e29998bc7e73051601b7f85529e313d656e045e411ef6ee2cfb",
+      "bytes": 8192
+    },
+    {
+      "i": 44,
+      "nuvem": "c",
+      "arquivo": "cabate-044-52520054b3e5.bin",
+      "sha256": "52520054b3e5ef0e8c856f304796ec4d2576fa9e17c69ba7105b32038671b7ad",
+      "bytes": 8192
+    },
+    {
+      "i": 45,
+      "nuvem": "a",
+      "arquivo": "cabate-045-99f0e5018c73.bin",
+      "sha256": "99f0e5018c739aa6c472b78f13ac1f39d358ded1f4780620fb6d50e30145a749",
+      "bytes": 8192
+    },
+    {
+      "i": 46,
+      "nuvem": "b",
+      "arquivo": "cabate-046-52870c68c851.bin",
+      "sha256": "52870c68c851804acb09a594fb37e7885f8377b22b8ba9457a58b285375cc4e6",
+      "bytes": 8192
+    },
+    {
+      "i": 47,
+      "nuvem": "c",
+      "arquivo": "cabate-047-a06b1211308c.bin",
+      "sha256": "a06b1211308c68b7c6410b0986d93ebb0104a0b86d924e30cac82478e054715c",
+      "bytes": 8192
+    },
+    {
+      "i": 48,
+      "nuvem": "a",
+      "arquivo": "cabate-048-b33e393b8b49.bin",
+      "sha256": "b33e393b8b4939ae32f67b280b2e7bed7b145d48e6d4484c504a10a7bf786f75",
+      "bytes": 8192
+    },
+    {
+      "i": 49,
+      "nuvem": "b",
+      "arquivo": "cabate-049-b2f7706c7181.bin",
+      "sha256": "b2f7706c71813247c6395313328880ea25c6b2cba393b1aa6ce0f32fabb796d8",
+      "bytes": 8192
+    },
+    {
+      "i": 50,
+      "nuvem": "c",
+      "arquivo": "cabate-050-50b56dad887f.bin",
+      "sha256": "50b56dad887fda56cfa43e38802e83f2fb0ad9d99472bb40fd1bc6bc36c2098d",
+      "bytes": 8192
+    },
+    {
+      "i": 51,
+      "nuvem": "a",
+      "arquivo": "cabate-051-84a39a269c6b.bin",
+      "sha256": "84a39a269c6b2e0b4c128999481c1bacb95c99868ccace325cd722ad19cfb424",
+      "bytes": 8192
+    },
+    {
+      "i": 52,
+      "nuvem": "b",
+      "arquivo": "cabate-052-dbdfca54c136.bin",
+      "sha256": "dbdfca54c136b4fa99cd308fe5e8f5db77b66cc2bcddc8f20bcd2cddd09d7c32",
+      "bytes": 8192
+    },
+    {
+      "i": 53,
+      "nuvem": "c",
+      "arquivo": "cabate-053-f54c94873919.bin",
+      "sha256": "f54c94873919ac209fce0e3530604d5ffdcbdc778d85f24ba1d06dded1f4783a",
+      "bytes": 8192
+    },
+    {
+      "i": 54,
+      "nuvem": "a",
+      "arquivo": "cabate-054-e9de37db5498.bin",
+      "sha256": "e9de37db5498f7e2afc4b99911bb261d8cbad5298fa56bf35cd2308693161ebb",
+      "bytes": 8192
+    },
+    {
+      "i": 55,
+      "nuvem": "b",
+      "arquivo": "cabate-055-a26d4b904b97.bin",
+      "sha256": "a26d4b904b97c92f2234fe083719f8d291f3c46af3f13f3e914865817c92a7e1",
+      "bytes": 8192
+    },
+    {
+      "i": 56,
+      "nuvem": "c",
+      "arquivo": "cabate-056-9e72386177eb.bin",
+      "sha256": "9e72386177eb37e95476853b7bc5d3008798da057e06212a7f9f44b85d4e6638",
+      "bytes": 8192
+    },
+    {
+      "i": 57,
+      "nuvem": "a",
+      "arquivo": "cabate-057-8654a9a7dd24.bin",
+      "sha256": "8654a9a7dd247b31950a41b88bdb6672cc06bad68aaa5dbbe754c28c3079e766",
+      "bytes": 8192
+    },
+    {
+      "i": 58,
+      "nuvem": "b",
+      "arquivo": "cabate-058-657da99795bf.bin",
+      "sha256": "657da99795bf2a971452fa9e5a172551068de9653cf35e29c229f304ef667612",
+      "bytes": 8192
+    },
+    {
+      "i": 59,
+      "nuvem": "c",
+      "arquivo": "cabate-059-18f33b4a7022.bin",
+      "sha256": "18f33b4a702262f5358516e4c9d61f16acdb2ead5f670b60d9e99d063f622098",
+      "bytes": 8192
+    },
+    {
+      "i": 60,
+      "nuvem": "a",
+      "arquivo": "cabate-060-62430623ae1d.bin",
+      "sha256": "62430623ae1d3c89b2422938a3361b108e17aad673ce0ff4f1a192438b9413ab",
+      "bytes": 8192
+    },
+    {
+      "i": 61,
+      "nuvem": "b",
+      "arquivo": "cabate-061-2359d64f8ff2.bin",
+      "sha256": "2359d64f8ff2c192c59b339287a8487ae983794f159332e2f0ea6f4aa00412b7",
+      "bytes": 8192
+    },
+    {
+      "i": 62,
+      "nuvem": "c",
+      "arquivo": "cabate-062-86eea752241f.bin",
+      "sha256": "86eea752241f45a1c11dd0dc96ba45a4d9729cbbbcf2f83a5e48995fe7e09a98",
+      "bytes": 8192
+    },
+    {
+      "i": 63,
+      "nuvem": "a",
+      "arquivo": "cabate-063-80763b6b9701.bin",
+      "sha256": "80763b6b97019c2365d029a21180b1c1e481bbd97ff04cab1f37a137230d47af",
+      "bytes": 8192
+    },
+    {
+      "i": 64,
+      "nuvem": "b",
+      "arquivo": "cabate-064-757724aecca3.bin",
+      "sha256": "757724aecca3a5fd5d21a1699c0b1e91e2e5cf4b3737402590993f7cc0a6189a",
+      "bytes": 8192
+    },
+    {
+      "i": 65,
+      "nuvem": "c",
+      "arquivo": "cabate-065-03cf022d8f9e.bin",
+      "sha256": "03cf022d8f9ea2c9beab915e660c72f2b8b6ae5adaf4f8522cd98e5a5d92ae08",
+      "bytes": 8192
+    },
+    {
+      "i": 66,
+      "nuvem": "a",
+      "arquivo": "cabate-066-f4fb0c2cfeff.bin",
+      "sha256": "f4fb0c2cfeff6696334373a9a44eb4a7045578ea0942536da2d9d899320eec5b",
+      "bytes": 8192
+    },
+    {
+      "i": 67,
+      "nuvem": "b",
+      "arquivo": "cabate-067-4b39f10ba1e6.bin",
+      "sha256": "4b39f10ba1e6860126c53c8c6f10118b69071cc26574ea2aa725feb3205368d0",
+      "bytes": 8192
+    },
+    {
+      "i": 68,
+      "nuvem": "c",
+      "arquivo": "cabate-068-a612ae790c7e.bin",
+      "sha256": "a612ae790c7e06674532777dd019b564e7fa061e630cc0a6a284a6b0a52d392b",
+      "bytes": 8192
+    },
+    {
+      "i": 69,
+      "nuvem": "a",
+      "arquivo": "cabate-069-b983fdd8b3d1.bin",
+      "sha256": "b983fdd8b3d1d2002eef02c5ceeed862db77d038e6ed9a1ce235c592ba8b41d5",
+      "bytes": 8192
+    },
+    {
+      "i": 70,
+      "nuvem": "b",
+      "arquivo": "cabate-070-61221b7f9ab8.bin",
+      "sha256": "61221b7f9ab8d583630b0c633fad1f9bacca378b64f3e7a04cf4186432cf82db",
+      "bytes": 8192
+    },
+    {
+      "i": 71,
+      "nuvem": "c",
+      "arquivo": "cabate-071-d78954f4782e.bin",
+      "sha256": "d78954f4782e6d86035a3b3124f7c238a72500a6d71233d34ffa4660ed917ae9",
+      "bytes": 8192
+    },
+    {
+      "i": 72,
+      "nuvem": "a",
+      "arquivo": "cabate-072-2e8737c9eae2.bin",
+      "sha256": "2e8737c9eae272940730b4bbac5ae3f7439577149b6df91965ce5cb2e4b79796",
+      "bytes": 8192
+    },
+    {
+      "i": 73,
+      "nuvem": "b",
+      "arquivo": "cabate-073-f6fd44630a35.bin",
+      "sha256": "f6fd44630a35c8cb3992794d20403a10d7cb72eabad15fdb85bd672cddadfafc",
+      "bytes": 8192
+    },
+    {
+      "i": 74,
+      "nuvem": "c",
+      "arquivo": "cabate-074-327a72db00d4.bin",
+      "sha256": "327a72db00d4b84959774c36db24c8111118f6a84df1974347d99516b0b7048a",
+      "bytes": 8192
+    },
+    {
+      "i": 75,
+      "nuvem": "a",
+      "arquivo": "cabate-075-529006a6cb42.bin",
+      "sha256": "529006a6cb4208fc63b70aa8fe525d34ee7c6dc02805efd74fc1ec66c0aa560e",
+      "bytes": 8192
+    },
+    {
+      "i": 76,
+      "nuvem": "b",
+      "arquivo": "cabate-076-aeeb1f3931e6.bin",
+      "sha256": "aeeb1f3931e61854280a72a56c5affd76846b002470897e5a0bd8139c655c2e9",
+      "bytes": 1053
+    }
+  ]
+}
